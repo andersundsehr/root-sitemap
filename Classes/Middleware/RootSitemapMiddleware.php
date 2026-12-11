@@ -43,7 +43,7 @@ class RootSitemapMiddleware implements MiddlewareInterface
 
         $renderHtml = $this->renderHtml($sitemapUrls);
         return (new HtmlResponse($renderHtml))
-            ->withAddedHeader('Content-Type', 'application/xml;charset=utf-8')
+            ->withHeader('Content-Type', 'application/xml;charset=utf-8')
             ->withAddedHeader('X-Robots-Tag', 'noindex');
     }
 
